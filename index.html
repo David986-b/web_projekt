@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>StudyShare FAQ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>StudyShare</h1>
+    <p>Платформа для студентов</p>
+</header>
+
+<div class="container">
+
+    <button class="main-btn" onclick="toggleFAQ()">
+        Часто задаваемие вопросы
+    </button>
+
+    <div id="faq" class="faq-box">
+
+        <button class="question-btn" onclick="showAnswer('q1')">
+            Вопросы про программистов
+        </button>
+        <div id="q1" class="answer">
+            Программисты создают сайты, приложения и игры. Они используют разные языки программирования.
+        </div>
+
+        <button class="question-btn" onclick="showAnswer('q2')">
+            Как работает замыкание в JavaScript?
+        </button>
+        <div id="q2" class="answer">
+            Замыкание — это функция, которая запоминает переменные из внешней области.
+
+            Пример:
+            function outer() {
+                let x = 10;
+                return function() {
+                    console.log(x);
+                }
+            }
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
